@@ -1,0 +1,3 @@
+variable "nasa_updates" {
+  
+}
